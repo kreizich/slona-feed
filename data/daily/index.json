@@ -1,20 +1,7 @@
 {
-  "updated_at": "2026-12-11T14:54:16Z",
+  "updated_at": "2026-12-12T14:40:52Z",
   "days": 89,
   "entries": [
-    {
-      "date": "2026-09-12",
-      "BTCUSDT_close": "77284.74000000",
-      "BTCUSDT_change_pct": 0.1033,
-      "ETHUSDT_close": "2526.16000000",
-      "ETHUSDT_change_pct": 0.4461,
-      "SOLUSDT_close": "101.74000000",
-      "SOLUSDT_change_pct": -0.6542,
-      "XRPUSDT_close": "1.36650000",
-      "XRPUSDT_change_pct": 0.8041,
-      "BNBUSDT_close": "726.68000000",
-      "BNBUSDT_change_pct": 0.0234
-    },
     {
       "date": "2026-09-13",
       "BTCUSDT_close": "76827.78000000",
@@ -1158,6 +1145,19 @@
       "XRPUSDT_change_pct": -4.184,
       "BNBUSDT_close": "440.66000000",
       "BNBUSDT_change_pct": -3.6935
+    },
+    {
+      "date": "2026-12-11",
+      "BTCUSDT_close": "46960.28000000",
+      "BTCUSDT_change_pct": 0.0732,
+      "ETHUSDT_close": "1449.45000000",
+      "ETHUSDT_change_pct": -0.0283,
+      "SOLUSDT_close": "57.29000000",
+      "SOLUSDT_change_pct": -1.2071,
+      "XRPUSDT_close": "0.77450000",
+      "XRPUSDT_change_pct": -0.8196,
+      "BNBUSDT_close": "445.36000000",
+      "BNBUSDT_change_pct": 1.0666
     }
   ]
 }
